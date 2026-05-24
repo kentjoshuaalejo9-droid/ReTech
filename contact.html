@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | E-Waste Advocacy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo" onclick="location.href='index.html'">
+        <img src="assets/logo.png" alt="RETECH" class="nav-logo-img" />
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="how.html">HOW TO RECYCLE</a>
+        <a href="centers.html">RECYCLE CENTER</a>
+        <a href="tips.html">TIPS &amp; GUIDE</a>
+        <a href="contact.html" class="active-link">CONTACT</a>
+        <button class="btn-involved" onclick="location.href='contact.html'">GET INVOLVED</button>
+      </nav>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="contact-hero">
+    <div class="contact-hero-text">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you. For inquiries, partnerships, or suggestions, reach out to us.</p>
+      <div class="contact-details">
+        <div class="contact-detail-item">
+          <i class="fas fa-envelope"></i>
+          <span>@ReTech.E-waste@gmail.com</span>
+        </div>
+        <div class="contact-detail-item">
+          <i class="fas fa-phone"></i>
+          <span>+63 0920122385</span>
+        </div>
+        <div class="contact-detail-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>143 Maysan Rd. Valenzuela City, Philippines</span>
+        </div>
+      </div>
+      <div class="social-icons contact-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="contact-form-wrap">
+      <form class="contact-form" onsubmit="submitForm(event)">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="text" name="subject" placeholder="Subject" />
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn-primary full-btn">Send Message</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <i class="fas fa-check-circle"></i>
+        <p>Thank you! Your message has been sent.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap"><img src="assets/logo.png" alt="RETECH" class="footer-logo-img" /><span class="footer-logo-name">RETECH</span></div>
+        <p>Small actions today, sustainable tomorrow.</p>
+        <p>123 Earth Lane, Green City, Philippines<br/>(02) 8123-4567</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="how.html">How to Recycle</a>
+        <a href="tips.html">Tips &amp; Guides</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get updates on e-waste news and our latest initiatives.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email" />
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 RETECH. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

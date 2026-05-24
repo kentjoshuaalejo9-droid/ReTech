@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tips &amp; Guides | E-Waste Advocacy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo" onclick="location.href='index.html'">
+        <img src="assets/logo.png" alt="RETECH" class="nav-logo-img" />
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="how.html">HOW TO RECYCLE</a>
+        <a href="centers.html">RECYCLE CENTER</a>
+        <a href="tips.html" class="active-link">TIPS &amp; GUIDE</a>
+        <a href="contact.html">CONTACT</a>
+        <button class="btn-involved" onclick="location.href='contact.html'">GET INVOLVED</button>
+      </nav>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="inner-hero">
+    <div class="inner-hero-text">
+      <h1>Tips &amp; Guides</h1>
+      <p>Simple things you can follow to reduce e-waste and help protect the environment.</p>
+    </div>
+    <div class="inner-hero-image">
+      <div class="img-placeholder tips-hero-img"><i class="fas fa-book-open"></i><span>Tips Hero Image</span></div>
+    </div>
+  </section>
+
+  <section class="section tips-grid-section">
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="img-placeholder tip-img"><i class="fas fa-shopping-cart"></i><span>Image</span></div>
+        <i class="fas fa-shopping-cart tip-icon"></i>
+        <h3>Buy What You Need</h3>
+        <p>Avoid impulse purchases of electronics. Choose quality and sustainable brands to minimize waste generation.</p>
+      </div>
+      <div class="tip-card">
+        <div class="img-placeholder tip-img"><i class="fas fa-tools"></i><span>Image</span></div>
+        <i class="fas fa-tools tip-icon"></i>
+        <h3>Maintain Your Devices</h3>
+        <p>Take care of your gadgets with proper maintenance and cleaning. Repair if possible instead of replacing.</p>
+      </div>
+      <div class="tip-card">
+        <div class="img-placeholder tip-img"><i class="fas fa-heart"></i><span>Image</span></div>
+        <i class="fas fa-heart tip-icon"></i>
+        <h3>Donate or Reuse</h3>
+        <p>If your device still works, consider donating to schools, charities, or individuals who need it more.</p>
+      </div>
+      <div class="tip-card">
+        <div class="img-placeholder tip-img"><i class="fas fa-recycle"></i><span>Image</span></div>
+        <i class="fas fa-recycle tip-icon"></i>
+        <h3>Recycle Properly</h3>
+        <p>Never throw electronics in regular trash. Always drop them off at a certified recycling location.</p>
+      </div>
+      <div class="tip-card">
+        <div class="img-placeholder tip-img"><i class="fas fa-user-shield"></i><span>Image</span></div>
+        <i class="fas fa-user-shield tip-icon"></i>
+        <h3>Remove Personal Data</h3>
+        <p>Before recycling or donating, wipe your personal data to protect your privacy and security.</p>
+      </div>
+      <div class="tip-card">
+        <div class="img-placeholder tip-img"><i class="fas fa-share-alt"></i><span>Image</span></div>
+        <i class="fas fa-share-alt tip-icon"></i>
+        <h3>Spread Awareness</h3>
+        <p>Share knowledge about e-waste and recycling with your community, friends, and family.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide Video -->
+  <section class="section guide-video-section">
+    <h2>Watch Our Recycling Guide</h2>
+    <div class="video-placeholder-wrap">
+      <div class="img-placeholder guide-video">
+        <i class="fas fa-play-circle"></i>
+        <span>Recycling Guide Video Placeholder</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap"><img src="assets/logo.png" alt="RETECH" class="footer-logo-img" /><span class="footer-logo-name">RETECH</span></div>
+        <p>Small actions today, sustainable tomorrow.</p>
+        <p>123 Earth Lane, Green City, Philippines<br/>(02) 8123-4567</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="how.html">How to Recycle</a>
+        <a href="tips.html">Tips &amp; Guides</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get updates on e-waste news and our latest initiatives.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email" />
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 RETECH. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recycling Centers | E-Waste Advocacy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo" onclick="location.href='index.html'">
+        <img src="assets/logo.png" alt="RETECH" class="nav-logo-img" />
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="how.html">HOW TO RECYCLE</a>
+        <a href="centers.html" class="active-link">RECYCLE CENTER</a>
+        <a href="tips.html">TIPS &amp; GUIDE</a>
+        <a href="contact.html">CONTACT</a>
+        <button class="btn-involved" onclick="location.href='contact.html'">GET INVOLVED</button>
+      </nav>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="inner-hero">
+    <div class="inner-hero-text">
+      <h1>Recycling Centers</h1>
+      <p>Find a recycling center near you.</p>
+    </div>
+  </section>
+
+  <section class="section centers-section">
+    <div class="centers-search">
+      <div class="search-bar">
+        <input type="text" placeholder="Search by city or location..." id="centerSearch" oninput="filterCenters()" />
+        <button class="btn-primary"><i class="fas fa-search"></i></button>
+      </div>
+      <select class="region-select" onchange="filterCenters()" id="regionFilter">
+        <option value="">All Regions</option>
+        <option>Metro Manila</option>
+        <option>Cebu</option>
+        <option>Davao</option>
+        <option>Laguna</option>
+      </select>
+    </div>
+
+    <div class="centers-layout">
+      <!-- Centers List -->
+      <div class="centers-list" id="centersList">
+        <div class="center-card" data-region="Metro Manila">
+          <div class="center-info">
+            <h3>GreenCycle Hub</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 123 Green Street, Makati City</p>
+            <p><i class="fas fa-phone"></i> (02) 8123-4567</p>
+          </div>
+          <span class="badge-open">Open</span>
+        </div>
+        <div class="center-card" data-region="Metro Manila">
+          <div class="center-info">
+            <h3>EcoWaste Solutions</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 456 Eco Avenue, Quezon City</p>
+            <p><i class="fas fa-phone"></i> (02) 8765-4321</p>
+          </div>
+          <span class="badge-open">Open</span>
+        </div>
+        <div class="center-card" data-region="Laguna">
+          <div class="center-info">
+            <h3>RecycleRight Center</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 789 Recycle Road, Biñan, Laguna</p>
+            <p><i class="fas fa-phone"></i> (049) 789-0123</p>
+          </div>
+          <span class="badge-closed">Closed</span>
+        </div>
+        <div class="center-card" data-region="Metro Manila">
+          <div class="center-info">
+            <h3>Sustainable Tech Hub</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 1 Planet Road, Mandaluyong</p>
+            <p><i class="fas fa-phone"></i> (02) 8999-8888</p>
+          </div>
+          <span class="badge-open">Open</span>
+        </div>
+        <div class="center-card" data-region="Cebu">
+          <div class="center-info">
+            <h3>Cebu Green Depot</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 55 Eco Lane, Cebu City</p>
+            <p><i class="fas fa-phone"></i> (032) 555-0199</p>
+          </div>
+          <span class="badge-open">Open</span>
+        </div>
+        <div class="center-card" data-region="Davao">
+          <div class="center-info">
+            <h3>Davao EcoHub</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 22 Mindanao Ave, Davao City</p>
+            <p><i class="fas fa-phone"></i> (082) 333-2211</p>
+          </div>
+          <span class="badge-open">Open</span>
+        </div>
+      </div>
+
+      <!-- Map Placeholder -->
+      <div class="map-container">
+        <div class="img-placeholder map-placeholder">
+          <i class="fas fa-map"></i>
+          <span>Interactive Map Placeholder<br/><small>Embed Google Maps or Leaflet here</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap"><img src="assets/logo.png" alt="RETECH" class="footer-logo-img" /><span class="footer-logo-name">RETECH</span></div>
+        <p>Small actions today, sustainable tomorrow.</p>
+        <p>123 Earth Lane, Green City, Philippines<br/>(02) 8123-4567</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="how.html">How to Recycle</a>
+        <a href="tips.html">Tips &amp; Guides</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get updates on e-waste news and our latest initiatives.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email" />
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 RETECH. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
